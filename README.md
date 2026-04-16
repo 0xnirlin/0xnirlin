@@ -44,7 +44,6 @@
 | 8 | Seraph | [Seraph](https://www.seraph.game/#/main) | [Report](https://github.com/0xnirlin/Private-Audits/blob/main/07-Seraph-Report.md) | 10/10 |
 | 9 | Zero Finance | [Zero Finance](https://zerog.finance/) | [Report](https://github.com/0xnirlin/Private-Audits/blob/main/08-ZeroFinance.md) | 7.8/10 |
 | 10 | Wirex | [Wirex](https://wirexapp.com/) | [Report (Old)](https://drive.google.com/file/d/1yD4GJtH7lu_zlWYx0Af8oAGthV19_2cS/view) | N/A |
-| 11 | Zero Dev | — | — | — |
 | 12 | PNP | — | — | — |
 
 ### L1 / Other
