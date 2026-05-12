@@ -1,4 +1,4 @@
-# Polyglot Security Researcher | Solana Turbine SVM Researcher | Uniswap Certified
+# Solana and EVM Independent Security Researcher
 
 ## 🔐 Audit Engagements
 
