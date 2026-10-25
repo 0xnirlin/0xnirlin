@@ -27,6 +27,29 @@
 
 ---
 
+## Building: Ziztu
+
+<p align="center">
+  <a href="https://getziztu.com/?utm_source=github&utm_medium=profile">
+    <img src="https://img.shields.io/badge/Ziztu-AI%20video%20from%20one%20idea-F4552B?style=for-the-badge" />
+  </a>
+  <a href="https://youtu.be/pebW4cr9zPk">
+    <img src="https://img.shields.io/badge/Watch-2%20minute%20demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+</p>
+
+Alongside security work, I build **[Ziztu](https://getziztu.com/?utm_source=github&utm_medium=profile)**, an AI video studio that turns one idea into a finished video, from the script to the voices.
+
+- **[Reel Factory](https://getziztu.com/reel-factory?utm_source=github&utm_medium=profile)**: one topic in, a ready-to-post Short or Reel out. 250+ styles in 19 formats, or paste a YouTube or Instagram link to copy its format.
+- **[AI YouTube Video Maker](https://getziztu.com/ai-youtube-video-maker?utm_source=github&utm_medium=profile)**: narrated 3 to 60 minute videos for faceless channels.
+- **[AI micro dramas](https://getziztu.com/ai-micro-dramas?utm_source=github&utm_medium=profile)**: vertical drama and anime episodes with the same cast in every shot.
+- **[Ziztu for DeepSeek Harness](https://github.com/0xnirlin/dsh-plugin-ziztu)**: plan, write and make micro dramas and anime episodes from your agent, through Ziztu's MCP server.
+- **[Best AI video generators for faceless YouTube channels](https://github.com/0xnirlin/best-ai-video-generators)**: an open list with prices read from each official pricing page.
+
+New accounts get 40 free credits, no card.
+
+---
+
 ## About
 
 I am an independent protocol security researcher focused on **Rust, Solana, SVM, EVM, and Move security**.
