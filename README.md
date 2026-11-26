@@ -30,23 +30,21 @@
 ## Building: Ziztu
 
 <p align="center">
-  <a href="https://getziztu.com/?utm_source=github&utm_medium=profile">
-    <img src="https://img.shields.io/badge/Ziztu-AI%20video%20from%20one%20idea-F4552B?style=for-the-badge" />
+  <a href="https://getziztu.com/clipper?utm_source=github&utm_medium=profile">
+    <img src="https://img.shields.io/badge/Ziztu%20Clip%20Maker-Turn%20streams%20into%20vertical%20clips-5B4DFF?style=for-the-badge" />
   </a>
-  <a href="https://youtu.be/pebW4cr9zPk">
-    <img src="https://img.shields.io/badge/Watch-2%20minute%20demo-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  <a href="https://getziztu.com/docs/mcp/clips?utm_source=github&utm_medium=profile">
+    <img src="https://img.shields.io/badge/Clip%20Maker%20MCP-Run%20in%20Claude%20%26%20Cursor-181717?style=for-the-badge" />
   </a>
 </p>
 
-Alongside security work, I build **[Ziztu](https://getziztu.com/?utm_source=github&utm_medium=profile)**, an AI video studio that turns one idea into a finished video, from the script to the voices.
+Alongside security work, I build **[Ziztu Clip Maker](https://getziztu.com/clipper?utm_source=github&utm_medium=profile)** and **[Ziztu](https://getziztu.com/?utm_source=github&utm_medium=profile)**, an AI video studio for stream clippers and faceless creators.
 
-- **[Reel Factory](https://getziztu.com/reel-factory?utm_source=github&utm_medium=profile)**: one topic in, a ready-to-post Short or Reel out. 250+ styles in 19 formats, or paste a YouTube or Instagram link to copy its format.
-- **[AI YouTube Video Maker](https://getziztu.com/ai-youtube-video-maker?utm_source=github&utm_medium=profile)**: narrated 3 to 60 minute videos for faceless channels.
-- **[AI micro dramas](https://getziztu.com/ai-micro-dramas?utm_source=github&utm_medium=profile)**: vertical drama and anime episodes with the same cast in every shot.
-- **[Ziztu for DeepSeek Harness](https://github.com/0xnirlin/dsh-plugin-ziztu)**: plan, write and make micro dramas and anime episodes from your agent, through Ziztu's MCP server.
-- **[Best AI video generators for faceless YouTube channels](https://github.com/0xnirlin/best-ai-video-generators)**: an open list with prices read from each official pricing page.
-
-New accounts get 40 free credits, no card.
+- **[Ziztu Clip Maker](https://getziztu.com/clipper?utm_source=github&utm_medium=profile)**: paste a YouTube, Twitch or Kick stream up to 10 hours long and get vertical 1080x1920 clips with 17 word-timed caption styles, hook titles, facecam framing and campaign rules. First video free (15 minutes, no card), then a 7-day free trial with 60 minutes and no watermark.
+- **[Ziztu Clip Maker MCP](https://getziztu.com/docs/mcp/clips?utm_source=github&utm_medium=profile)** ([`0xnirlin/ziztu`](https://github.com/0xnirlin/ziztu)): clip streams directly inside Claude, Claude Code, Codex, Cursor or Hermes Agent (`https://getziztu.com/mcp/clips`).
+- **Free Clip Downloaders**: [Twitch Clip Downloader](https://getziztu.com/tools/twitch-clip-downloader?utm_source=github&utm_medium=profile) and [Kick Clip Downloader](https://getziztu.com/tools/kick-clip-downloader?utm_source=github&utm_medium=profile) (no login, no watermark).
+- **[Reel Factory](https://getziztu.com/reel-factory?utm_source=github&utm_medium=profile)** & **[AI YouTube Video Maker](https://getziztu.com/ai-youtube-video-maker?utm_source=github&utm_medium=profile)**: faceless Shorts, Reels and narrated 2 to 60 minute YouTube videos.
+- **[Ziztu Affiliate Program](https://getziztu.com/affiliates?utm_source=github&utm_medium=profile)**: 30% recurring commission for life.
 
 ---
 
